@@ -844,6 +844,40 @@
   </a>
 </div>
 
+<!-- ===== Просмотр фотографий ===== -->
+<div class="lb" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Просмотр фотографий">
+  <div class="lb__backdrop" data-lb-close></div>
+
+  <button class="lb__btn lb__close" type="button" id="lbClose" aria-label="Закрыть (Esc)">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+
+  <button class="lb__btn lb__nav lb__nav--prev" type="button" id="lbPrev" aria-label="Предыдущее фото">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+  </button>
+  <button class="lb__btn lb__nav lb__nav--next" type="button" id="lbNext" aria-label="Следующее фото">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+  </button>
+
+  <div class="lb__stage" id="lbStage">
+    <img class="lb__img" id="lbImg" src="" alt="" draggable="false">
+  </div>
+
+  <div class="lb__panel">
+    <p class="lb__caption" id="lbCaption"></p>
+    <div class="lb__tools">
+      <button class="lb__btn lb__btn--sm" type="button" id="lbOut" aria-label="Уменьшить">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg>
+      </button>
+      <span class="lb__zoom" id="lbZoom">100%</span>
+      <button class="lb__btn lb__btn--sm" type="button" id="lbIn" aria-label="Увеличить">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+      </button>
+      <span class="lb__counter" id="lbCount"></span>
+    </div>
+  </div>
+</div>
+
 <!-- ===== Файлы cookie ===== -->
 <aside class="cookie" id="cookieBar" hidden aria-labelledby="cookieTitle">
   <div class="cookie__inner">
