@@ -1011,20 +1011,24 @@ p:last-child { margin-bottom: 0; }
 .fab__btn--tel .fab__ico { fill: #23180C; }
 .fab__btn--tel:hover { background: linear-gradient(140deg, var(--gold-pale), var(--gold-lt) 70%, var(--gold)); }
 
-/* номер спрятан: раскрывается при наведении на компьютере */
-.fab__label {
-  max-width: 0;
-  overflow: hidden;
-  white-space: nowrap;
-  opacity: 0;
-  font-size: .88rem;
-  font-weight: 500;
-  letter-spacing: .02em;
-  color: #23180C;
-  transition: max-width .45s cubic-bezier(.3, .7, 0, 1), opacity .3s ease, margin-left .45s ease;
-}
+/* на тач-устройствах номера нет вовсе, чтобы иконка стояла ровно по центру */
+.fab__label { display: none; }
 
 @media (hover: hover) and (pointer: fine) {
+  /* номер спрятан и раскрывается при наведении */
+  .fab__label {
+    display: block;
+    max-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    opacity: 0;
+    font-size: .88rem;
+    font-weight: 500;
+    letter-spacing: .02em;
+    color: #23180C;
+    transition: max-width .45s cubic-bezier(.3, .7, 0, 1), opacity .3s ease, margin-left .45s ease;
+  }
+
   .fab__btn--tel {
     width: auto;
     min-width: 3.1rem;
